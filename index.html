@@ -16,119 +16,146 @@
     ></script>
     <style>
       * {
-        font-size: 13px;
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #212529;
+        background: #fff;
+        font-size: 12px;
+        line-height: 1.35;
+      }
+      .cv {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0 auto;
+        padding: 10mm 11mm;
+      }
+      .header {
+        padding: 16px 20px;
+      }
+      h2 {
+        margin-bottom: 0.2rem;
+        font-size: 1.45rem;
+      }
+      h5 {
+        margin-bottom: 0.15rem;
+        font-size: 1rem;
+      }
+      p,
+      ul {
+        margin-bottom: 0.35rem;
+      }
+      ul {
+        padding-left: 1.15rem;
+      }
+      .job + .job {
+        margin-top: 0.45rem;
+      }
+      .content {
+        padding: 12px 20px;
+      }
+      hr {
+        margin: 0.55rem 0;
+      }
+      .contact-icons img {
+        width: 24px;
+        height: 24px;
       }
       @media print {
-        bg-secondary {
-          background-color: #6c757d!important;
+        @page {
+          size: A4;
+          margin: 0;
+        }
+        body,
+        html {
+          width: 210mm;
+          height: 297mm;
+        }
+        .cv {
+          margin: 0;
+          padding: 9mm 10mm;
+        }
+        .header,
+        .bg-secondary {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
         }
       }
     </style>
   </head>
   <body>
-    <div class="container mt-4">
-      <div class="row text-white bg-secondary pt-4">
-        <div class="col-3">
-          <div class="text-center">
-            <img
-              src="./ongkarak.jpg"
-              alt="ongkarak"
-              class="rounded-circle"
-              style="width: 130px; height: 130px"
-            />
-          </div>
+    <main class="cv">
+      <div class="row header text-white bg-secondary">
+        <div class="col-4 d-flex flex-column justify-content-center">
           <div>
             <h2>Ongkarak Komol</h2>
             <h5>Software Developer</h5>
           </div>
+          <div class="contact-icons mt-2">
+            <img src="./icons8-gmail-48.png" alt="Gmail" />
+            <img src="./icons8-linkedin-48.png" alt="LinkedIn" />
+            <img src="./icons8-github-48.png" alt="GitHub" />
+          </div>
+          <span>ongkarak.komol@gmail.com</span>
+          <span>083-9078327</span>
         </div>
         <div class="col-8">
           <h5>CAREER OBJECTIVE</h5>
           <p>
-            My career goal is to design and develop innovative software
-            solutions that meet client and user needs by continuously improving
-            my skills and knowledge, learning new technologies and collaborating
-            in a fast-paced environment. Seeking a challenging developer role to
-            make a meaningful contribution and grow my career.
+            Backend developer focused on building reliable, scalable software
+            that solves real business needs. Experienced in full-stack delivery,
+            system integration, and cross-functional collaboration.
           </p>
-          <div>
-            <img src="./icons8-gmail-48.png" alt="gmail" />
-            <img src="./icons8-linkedin-48.png" alt="linkedin" />
-            <img src="./icons8-github-48.png" alt="github" />
-          </div>
-          <h5>ongkarak.komol@gmail.com</h5>
-          <h5>083-9078327</h5>
         </div>
       </div>
-      <div class="row border border-secondary border-2 px-4">
+      <div class="row content border border-secondary border-2">
         <div class="col-12">
           <h2 class="text-secondary">Education</h2>
           <span class="text-secondary">2012 - 2016</span>
           <h5>King Mongkut’s University of Technology Thonburi</h5>
-          <span>Information Technology</span><br />
-          <span>Bachelor of Science</span>
+          <span>Bachelor of Science, Information Technology</span>
           <hr />
         </div>
         <div class="col-12">
           <h2 class="text-secondary">Work Experience</h2>
-          <div>
-            <span class="text-secondary">Feb 2023 - Now</span>
+          <div class="job">
+            <span class="text-secondary">Nov 2024 - Nov 2026</span>
+            <h5>Gothet Co., Ltd.</h5>
+            <span>Senior Backend Developer / Lead Developer</span>
+            <ul>
+              <li>Lead a B2B platform, overseeing system design, backend, frontend, and deployment.</li>
+            </ul>
+          </div>
+          <div class="job">
+            <span class="text-secondary">Feb 2023 - Oct 2024</span>
             <h5>We Move Platform Co., Ltd.</h5>
             <span>Full-stack Developer Supervisor</span>
             <ul>
-              <li>
-                A booking platform for all types of freight vehicles.
-              </li>
-              <li>Design and develop for the admin program.</li>
-              <li>
-                Responsible for debelop in terms of finance both backend - frontend
-              </li>
+              <li>Developed freight booking, admin, and financial systems.</li>
             </ul>
             <span><b>skill: </b>Node.js · TypeScript · Next.js · Nest.js · Sequelize</span>
           </div>
-          <div class="mt-2">
+          <div class="job">
             <span class="text-secondary">Sep 2019 - Feb 2023</span>
             <h5>Asia Alliance Partner Co. Ltd.</h5>
             <span>PHP Programmer</span>
             <ul>
-              <li>
-                Lead the development of a new system for managing stock
-                inventory and integrating it with existing accounting software.
-              </li>
-              <li>Design and develop new user interfaces for the program.</li>
-              <li>
-                Regularly maintain and update the accounting program as needed.
-              </li>
-              <li>
-                Utilize PHP as the primary programming language for back-end
-                development and Vue.js for front-end development.
-              </li>
+              <li>Developed and maintained inventory, accounting, and UI systems.</li>
             </ul>
             <span><b>skill: </b>PHP · CodeIgniter · Vue.js · Bootstrap · Accounting flow</span>
           </div>
-          <div class="mt-2">
+          <div class="job">
             <span class="text-secondary">Jun 2017 - Sep 2019</span>
             <h5>BestServe Consulting Co. ltd.</h5>
             <span>IT Helpdesk Engineer</span>
-            <span>Honda Automobile (Thailand) Co., Ltd. (Jan 2018 - Sep 2019)</span>
             <ul>
-              <li>
-                Take care of Honda dealers nationwide that use SAP software. 
-              </li>
-            </ul>
-            <span>The Mall Group Company Ltd. (Jun 2017 - Dec 2018)</span>
-            <ul>
-              <li>
-                Open a ticket for all IT activities in the ITIL.
-              </li>
-              <li>
-                Analyze report to fifind a solution.
-              </li>
+              <li>Supported SAP users at Honda dealers nationwide and handled ITIL tickets for The Mall Group.</li>
             </ul>
             <span><b>skill: </b>ITIL · Technical Support</span>
+          </div>
         </div>
       </div>
-      <div class="row"></div>
-    </div>
+    </main>
   </body>
 </html>
